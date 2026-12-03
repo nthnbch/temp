@@ -5518,5 +5518,10 @@
     "timestamp": "2026-12-02T16:58:17Z",
     "temperature": 22.95,
     "humidity": 40
+  },
+  {
+    "timestamp": "2026-12-03T18:37:30Z",
+    "temperature": 22.83,
+    "humidity": 41
   }
 ]
