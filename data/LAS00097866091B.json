@@ -7623,5 +7623,10 @@
     "timestamp": "2027-01-02T01:44:54Z",
     "temperature": 18.42,
     "humidity": 39
+  },
+  {
+    "timestamp": "2027-01-02T08:32:49Z",
+    "temperature": 18.4,
+    "humidity": 39
   }
 ]
